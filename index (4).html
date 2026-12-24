@@ -592,8 +592,63 @@ footer{border-top:1px solid var(--line)!important}
 .lbl>span:not(.n):not(.ln)::after{content:"]\200E"}
 
 /* bracket glyphs must render LTR even inside RTL text */
-.lbl>span:not(.n):not(.ln)::before{content:"]"!important;margin-inline-end:.45em}
-.lbl>span:not(.n):not(.ln)::after{content:"["!important;margin-inline-start:.45em}
+.lbl>span:not(.n):not(.ln)::before{content:"["!important;margin-inline-end:.45em}
+.lbl>span:not(.n):not(.ln)::after{content:"]"!important;margin-inline-start:.45em}
+
+/* ---------- v3: cream hero, paper portrait ---------- */
+.hero{background:var(--paper)!important;color:var(--ink)!important}
+.hero .lbl{color:#0E7F8C!important}
+.hero h1{color:var(--ink)!important;font-size:clamp(42px,6.2vw,90px)!important;line-height:1.45!important;
+  margin:0 0 16px!important;padding-bottom:.06em!important}
+.hero h1 .w300{color:var(--ink)!important}
+.hero .lead{color:rgba(10,30,60,.78)!important}
+.hero .tel{color:rgba(10,30,60,.58)!important}
+.hero .tel b{color:var(--ink)!important}
+.hero .cta{background:var(--ink)!important;color:var(--paper)!important}
+.hero .chip{background:#fff!important;border:1px solid rgba(10,30,60,.12)!important;color:rgba(10,30,60,.75)!important;
+  box-shadow:0 12px 28px -24px rgba(10,30,60,.6)}
+.hero .chip i{background:#0E7F8C!important}
+.hero .chip em{color:rgba(10,30,60,.48)!important}
+.hero .chip b{color:var(--ink)!important;unicode-bidi:isolate}
+.hero .chip b:before{color:rgba(10,30,60,.25)!important}
+.hero .pth{border:1px solid rgba(10,30,60,.16)!important;color:rgba(10,30,60,.78)!important}
+.hero a.pth{border-color:rgba(14,127,140,.38)!important}
+.hero .pth b{color:var(--ink)!important}
+.navy .typeblock{color:rgba(243,239,228,.13)!important}
+
+/* portrait: bare, soft sky glow only */
+.accent{background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;overflow:visible!important}
+.accent:before{inset:-8% -14% -16%!important;border-radius:50%!important;opacity:.85;
+  background:radial-gradient(circle at 50% 38%,rgba(47,212,228,.42),rgba(47,212,228,0) 68%)!important;filter:blur(54px)!important}
+.ring,.seal{display:none!important}
+.shot img{border-radius:18px!important;box-shadow:0 44px 90px -46px rgba(10,30,60,.42)!important}
+.acc-body{padding:18px 2px 0!important;gap:0!important;align-items:flex-start!important}
+.accent .big,.accent .cap{display:none!important}
+.acc-body .ready{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:500;font-size:14px;
+  line-height:1.6;color:rgba(10,30,60,.6);margin-bottom:12px}
+.accent .go{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(10,30,60,.22)!important;
+  padding:10px 18px!important;font-size:14px!important;box-shadow:none!important}
+
+/* labels: small rule + label, no brackets */
+.lbl>span:not(.n):not(.ln){display:inline-flex;align-items:center}
+.lbl>span:not(.n):not(.ln)::before{content:""!important;display:inline-block;width:26px;height:1px;
+  background:currentColor;opacity:.5;vertical-align:middle;margin-inline-end:.55em}
+.lbl>span:not(.n):not(.ln)::after{content:none!important}
+
+/* amiri breathing room */
+.h2,.stack-h,.final .huge{line-height:1.45!important}
+
+.hero .lead b{color:var(--ink)!important;font-weight:600!important}
+.hero .lbl .ln{background:currentColor}
+.accent{max-width:330px;margin-inline-start:auto!important;margin-inline-end:0!important}
+.accent:before{inset:-14% -22% -18%!important;opacity:1!important;
+  background:radial-gradient(circle at 50% 36%,rgba(47,212,228,.62),rgba(47,212,228,.16) 46%,rgba(47,212,228,0) 72%)!important;filter:blur(58px)!important}
+.acc-body{padding:14px 0 0!important;align-items:flex-end!important}
+.acc-body .ready{text-align:end}
+
+.brush svg{bottom:-.10em!important}
+.brush{padding-bottom:.62em!important}
+.acc-body .ready{font-size:17px!important;font-weight:600!important;color:rgba(10,30,60,.82)!important;line-height:1.5!important}
 </style>
 
 <link rel="canonical" href="https://islamelmenshawy.github.io/islam2/">
@@ -660,7 +715,7 @@ footer{border-top:1px solid var(--line)!important}
 
 <main id="main">
 
-  <section class="navy hero">
+  <section class="hero">
     <div class="wrap cols">
       <div class="txt">
         <div class="lbl"><span class="n">01</span><span>مبيعات برمجيات B2B · ذكاء اصطناعي</span><span class="ln"></span></div>
@@ -674,8 +729,8 @@ footer{border-top:1px solid var(--line)!important}
         <a class="cta" href="https://wa.me/201069452610?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9%20%D9%A1%D9%A5%20%D8%AF%D9%82%D9%8A%D9%82%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A." target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>احجز مكالمة 15 دقيقة</span></a>
         <span class="tel">أو اتصل على <b>+20 106 945 2610</b></span>
         <div class="chips" aria-label="حقائق سريعة">
-          <span class="chip"><i></i><em>الخبرة</em><b>١٠ سنين</b></span>
-          <span class="chip"><i></i><em>التسليم</em><b>٥ أيام</b></span>
+          <span class="chip"><i></i><em>الخبرة</em><b>10 سنين</b></span>
+          <span class="chip"><i></i><em>التسليم</em><b>5 أيام</b></span>
           <span class="chip"><i></i><em>الأدوات</em><b>Sheets + ManyChat</b></span>
         </div>
         <div class="paths" aria-label="اختار المسار">
@@ -684,22 +739,19 @@ footer{border-top:1px solid var(--line)!important}
         </div>
       </div>
       <aside class="accent">
-        <div class="seal" aria-hidden="true"></div>
-        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92"/></svg>
         <picture class="shot">
           <source type="image/webp" srcset="https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-360.webp 360w, https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-520.webp 520w, https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-880.webp 880w" sizes="(max-width:760px) 100vw, 320px">
           <img src="https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-520.jpg" srcset="https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-360.jpg 360w, https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-520.jpg 520w, https://islamelmenshawy.github.io/islam-site/v2/assets/portrait-880.jpg 880w" sizes="(max-width:760px) 100vw, 320px" alt="إسلام المنشاوي" width="520" height="651" decoding="async" fetchpriority="high">
         </picture>
         <div class="acc-body">
-        <span class="cap">جاهز في</span>
-        <span class="big" aria-hidden="true">خمسة<br>أيام</span>
+        <span class="ready">جاهز في خمسة أيام</span>
         <a class="go" href="https://wa.me/201069452610?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9%20%D9%A1%D9%A5%20%D8%AF%D9%82%D9%8A%D9%82%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%81%D8%B1%D9%8A%D9%82%20%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA%20%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A." target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>مكالمة 15 دقيقة</span></a>
         </div>
       </aside>
     </div>
   </section>
 
-  <section class="cream band" id="me">
+  <section class="navy band" id="me">
     <div class="wrap">
       <div class="lbl"><span class="n">02</span><span>مين أنا</span><span class="ln"></span></div>
       <h2 class="h2">باني أنظمة مبيعات، <span class="w300" style="display:inline">مش كلام على السوشيال</span></h2>
